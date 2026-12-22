@@ -9,6 +9,8 @@ macOS、Android 和 Windows 安装包在 [Releases](https://github.com/yuankui/w
 - **iOS（非中国大陆区 App Store）**：直接搜索「单词斩怪大作战」，或通过 [App Store](https://apps.apple.com/app/id6849054940) 下载。
 - **iOS（中国大陆区账号）**：通过 [TestFlight 公开测试链接](https://testflight.apple.com/join/nzBaURV5) 安装试玩（暂未上架中国大陆区 App Store）。
 
+![单词斩怪大作战游戏截图](assets/gameplay.png)
+
 ## 设计
 
 词书里的每个单词都藏着一种力量。怪兽吞掉了书页上的文字，只有真正认出词义，这些词才会重新发挥作用。
