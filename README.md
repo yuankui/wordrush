@@ -4,7 +4,7 @@
 
 **选对词义就出招，连续答对打出连击。** 在这款 3D 跑酷游戏里，你可以一边打怪，一边背英语和日语单词。免费游玩，无广告，无需注册。
 
-*A free 3D game for Chinese speakers learning English and Japanese. Pick the right Chinese meaning to attack, chain combos, and break the boss’s shield.*
+*A free 3D game for Chinese speakers learning English and Japanese. Pick the right Chinese meaning to attack, chain combos, and break the boss’s shield. Menus are available in Chinese, English, and Japanese.*
 
 **下载游戏**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS 中国大陆区 · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS 其他地区 · App Store](https://apps.apple.com/app/id6849054940)
 
@@ -21,7 +21,7 @@
 
 默认出战的剑士**曜川**会冲刺挥剑。攒够 300 金币，还可以解锁魔法师**墨莉**，让她挥笔施法。
 
-英语和日语的词条进度、每日目标、复习队列和成绩统计各自独立记录。
+英语和日语的词条进度、每日目标、复习队列和成绩统计各自独立记录。界面默认跟随系统语言，支持中文、英语和日语，也可以在设置里手动切换。
 
 ## 第二天回来，怎么复习？
 
