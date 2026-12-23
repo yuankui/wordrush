@@ -6,7 +6,9 @@
 
 **下载游戏**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS 中国大陆区 · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS 其他地区 · App Store](https://apps.apple.com/app/id6849054940)
 
-![单词斩怪大作战实机画面，战斗中从四个中文选项里选出正确词义](https://raw.githubusercontent.com/yuankui/wordrush/main/assets/gameplay.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8bf0fbb0-3ef3-4e7b-9088-e0b82e2a31c6" alt="单词斩怪大作战实机演示，从选词出招、连击和击破汤锅王护盾，到 SSS+ 评级与五维雷达图" width="640">
+</p>
 
 ## 第一局怎么玩？
 
