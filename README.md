@@ -1,3 +1,5 @@
+**中文** | [English](README-en.md)
+
 # 单词斩怪大作战 · Word Rush
 
 **选对词义就出招，连续答对打出连击。** 在这款 3D 跑酷游戏里，你可以一边打怪，一边背英语和日语单词。免费游玩，无广告，无需注册。
@@ -37,6 +39,6 @@
 
 手机支持横屏和竖屏。触屏点暂停按钮，电脑按 `Esc` 暂停。
 
-本仓库提供游戏安装包和玩法说明，游戏使用 Godot 开发。遇到问题时，欢迎[提交反馈](https://github.com/yuankui/wordrush/issues/new)，请附上设备型号、游戏版本和复现步骤。
+本仓库提供游戏安装包和玩法说明。遇到问题时，欢迎[提交反馈](https://github.com/yuankui/wordrush/issues/new)，请附上设备型号、游戏版本和复现步骤。
 
 [游戏官网](https://funloop.dev/wordrush) ｜ [所有版本](https://github.com/yuankui/wordrush/releases)
