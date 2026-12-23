@@ -1,58 +1,40 @@
-# 单词斩怪大作战
+# 单词斩怪大作战 · Word Rush
 
-基于 Godot 开发的 3D 跑酷打怪背单词游戏。免费游玩，无需注册，无广告。开场有一段带中文配音的序章动画。
+**选对词义就出招，连续答对打出连击。** 在这款 3D 跑酷游戏里，你可以一边打怪，一边背英语和日语单词。免费游玩，无广告，无需注册。
 
-主角自动前进，遇到怪时给出单词和四个中文选项。答对就出手斩怪，答得越快，连击和招式越猛。
+*A free 3D game for Chinese speakers learning English and Japanese. Pick the right Chinese meaning to attack, chain combos, and break the boss’s shield.*
 
-macOS、Android 和 Windows 安装包在 [Releases](https://github.com/yuankui/wordrush/releases)。
+**下载游戏**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS 中国大陆区 · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS 其他地区 · App Store](https://apps.apple.com/app/id6849054940)
 
-- **iOS（非中国大陆区 App Store）**：直接搜索「单词斩怪大作战」，或通过 [App Store](https://apps.apple.com/app/id6849054940) 下载。
-- **iOS（中国大陆区账号）**：通过 [TestFlight 公开测试链接](https://testflight.apple.com/join/nzBaURV5) 安装试玩（暂未上架中国大陆区 App Store）。
+![单词斩怪大作战实机画面，战斗中从四个中文选项里选出正确词义](https://raw.githubusercontent.com/yuankui/wordrush/main/assets/gameplay.png)
 
-![单词斩怪大作战游戏截图](assets/gameplay.png)
+## 第一局怎么玩？
 
-## 设计
+1. **选一本词书。** 英语可选小学、初中、高中、四级、六级、雅思或托福，日语可选 JLPT N5 到 N1。
+2. **点「开始学习」。** 先看新词、释义和例句，再用刚学的词挑战怪物。角色会自动向前跑，你只管认词。
+3. **选词义，打连击。** 点选答案，或按键盘 `1` `2` `3` `4`。答得越快，出招越利落。答错或超时，怪物就会反击，连击中断。错词会在 Boss 战前再考，直到答对。
+4. **击破 Boss 的护盾。** 遇到汤锅王或相扑手僵尸时，每答对一次就能打碎一层护盾。打完可以查看评级、得分和错词。
 
-词书里的每个单词都藏着一种力量。怪兽吞掉了书页上的文字，只有真正认出词义，这些词才会重新发挥作用。
+默认出战的剑士**曜川**会冲刺挥剑。攒够 300 金币，还可以解锁魔法师**墨莉**，让她挥笔施法。
 
-两位勇士可以出战：
+## 第二天回来，怎么复习？
 
-- **曜川**：剑士，默认出战。答对后冲刺挥剑。
-- **墨莉**：魔法师，用 300 金币解锁。答对后挥笔施法。
+点首页的**「复习」**就能直接开打。游戏按间隔复习安排出题，优先考到期的词。到期词不够时，会用学过但还没掌握的词补足。每个词在普通战斗和 Boss 战各考一次。
 
-支持横屏与手机竖屏切换。主角自动前进，没有方向键，也没有单独的攻击键。认词本身就是出手。
+同一个词在多本词书里出现，学习进度只记一份。熟悉的词可以标为「已掌握」，以后学习和复习都会跳过。每天学多少新词、每局打多少词，都可以在首页的词书设置里调整。
 
-## 玩法
+## 安装与操作
 
-首页有两个入口。学习模式先学词再打怪测验，复习模式直接打怪四选一。学习与复习按遗忘曲线安排。
+| 平台 | 安装方式 |
+| --- | --- |
+| iOS（中国大陆区账号） | 打开 [TestFlight 公开测试](https://testflight.apple.com/join/nzBaURV5)，按提示安装。 |
+| iOS（其他地区账号） | 前往 [App Store](https://apps.apple.com/app/id6849054940)，或搜索「单词斩怪大作战」。 |
+| Android | 在 [最新版](https://github.com/yuankui/wordrush/releases/latest) 的 Assets 下下载以 `-android.apk` 结尾的安装包。使用调试签名，需手动安装。 |
+| Windows 10 及以上 | 下载 [最新版](https://github.com/yuankui/wordrush/releases/latest) 的 `-windows.exe` 文件，直接运行。文件未签名，SmartScreen 可能提示。 |
+| macOS | 下载 [最新版](https://github.com/yuankui/wordrush/releases/latest) 的 `-macos.zip` 文件，解压后打开已公证的 App。 |
 
-**开始学习**只学新词。先进入学习阶段：路上没有怪，逐个亮出单词和正确释义，并给出例句。学完后进入正式战斗，用刚学的词再考一遍。
+手机支持横屏和竖屏。触屏点暂停按钮，电脑按 `Esc` 暂停。
 
-**复习**没有学习阶段，直接开打。优先取到期的词，到期不够时用已经学过、尚未标成已掌握的词补上。每个词在正式阶段答一遍，Boss 战再答一遍。
+本仓库提供游戏安装包和玩法说明，游戏使用 Godot 开发。遇到问题时，欢迎[提交反馈](https://github.com/yuankui/wordrush/issues/new)，请附上设备型号、游戏版本和复现步骤。
 
-正式战斗里，队首的怪靠近时亮出当前单词。点选项，或按键盘 `1` `2` `3` `4`。
-
-- 答对：主角出手。越快，招式越利落；连续答对会换成更强的连击招。
-- 答错或超时：怪出手，连击清零，这只怪回到队尾，之后再问同一个词。
-- 本局答错过的词，会在进 Boss 前再问一轮，直到答对。
-
-词打完后 Boss 登场，带着分层护盾。每答对一次打碎一层。Boss 会出招，答对就能躲开并反击。开局有一半机会遇到汤锅王，另一半遇到相扑手僵尸。
-
-结算页给出本局评级、得分和错词。进度按单词保存：同一个词出现在多本词书里，也只记一份。到期复习按本地日期的零点计算。
-
-首页可切换英语和日语。英语词书有七本：小学、初中、高中、四级、六级、雅思、托福。日语词书为 N5 至 N1。每局最多词数和每天新学目标可以在首页的词书设置里改。已经会的词可以标成「已掌握」，之后不再进入学习和复习。
-
-## 操作
-
-| 动作 | 键盘 | 触屏 |
-| --- | --- | --- |
-| 选择四个选项 | `1` `2` `3` `4` | 点选项 |
-| 暂停 | `Esc` | 点暂停 |
-
-## 下载
-
-- **iOS（非中国大陆区 App Store）**：直接搜索「单词斩怪大作战」，或通过 [App Store](https://apps.apple.com/app/id6849054940) 下载。
-- **iOS（中国大陆区账号）**：通过 [TestFlight 公开测试链接](https://testflight.apple.com/join/nzBaURV5) 安装试玩（暂未上架中国大陆区 App Store）。
-- macOS：`word-rush-<版本>-macos.zip`，已公证。解压后打开里面的 App。
-- Android：`word-rush-<版本>-android.apk`，debug 签名，可侧载，不能上架应用商店。
-- Windows：`word-rush-<版本>-windows.exe`，单文件可执行程序，未签名，需要 Windows 10 及以上（SmartScreen 可能提示）。
+[游戏官网](https://funloop.dev/wordrush) ｜ [所有版本](https://github.com/yuankui/wordrush/releases)
