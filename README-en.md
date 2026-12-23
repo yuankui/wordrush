@@ -19,7 +19,7 @@
 3. **Pick the meaning and build combos.** Tap an answer, or press `1` `2` `3` `4` on the keyboard. Faster answers make cleaner attacks. A wrong answer or timeout lets the monster strike back and breaks the combo. Missed words are asked again before the Boss fight until you get them right.
 4. **Break the Boss’s shield.** When you face the Soup Pot King (汤锅王) or the Sumo Zombie (相扑手僵尸), each correct answer shatters one shield layer. After the fight, you can review your rank, score, and missed words.
 
-The default swordsman **Yaochuan (曜川)** dashes in with a sword. Collect 300 coins to unlock the mage **Moli (墨莉)**, who casts spells with a brush.
+The default swordsman **Ray (曜川)** dashes in with a sword. Collect 300 coins to unlock the mage **Moli (墨莉)**, who casts spells with a brush.
 
 ## How do you review the next day?
 
