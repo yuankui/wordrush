@@ -2,9 +2,9 @@
 
 # 单词斩怪大作战 · Word Rush
 
-**选对词义就出招，连续答对打出连击。** 在这款 3D 跑酷游戏里，你可以一边打怪，一边背英语和日语单词。免费游玩，无广告，无需注册。
+**选对词义就出招，连续答对打出连击。** 在这款 3D 跑酷游戏里，你可以一边打怪，一边背英语和日语单词。游戏支持中/英/日三语界面，以及中文学英语、中文学日语、英文学日语、日文学英语四种学习组合。免费游玩，无广告，无需注册。
 
-*A free 3D game for Chinese speakers learning English and Japanese. Pick the right Chinese meaning to attack, chain combos, and break the boss’s shield.*
+*A free 3D vocabulary action game for learning English and Japanese—supporting Chinese, English, and Japanese UI & definitions (ZH→EN/JA, EN→JA, JA→EN). Pick the right meaning to attack, chain combos, and break the boss’s shield.*
 
 **下载游戏**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS 中国大陆区 · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS 其他地区 · App Store](https://apps.apple.com/app/id6849054940)
 

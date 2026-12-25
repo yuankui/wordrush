@@ -2,9 +2,7 @@
 
 # Word Rush · 单词斩怪大作战
 
-**Pick the right meaning to attack, and chain combos by answering correctly in a row.** In this 3D runner, you fight monsters while learning English and Japanese vocabulary. Free to play, with no ads and no sign-up.
-
-*A free 3D game for Chinese speakers learning English and Japanese. Pick the right Chinese meaning to attack, chain combos, and break the boss’s shield.*
+**Pick the right meaning to attack, and chain combos by answering correctly in a row.** In this 3D runner, you fight monsters while learning English and Japanese vocabulary. The UI and definitions are available in Chinese, English, and Japanese, with four study directions: Chinese → English/Japanese, English → Japanese, and Japanese → English. Free to play, with no ads and no sign-up.
 
 **Download**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS China Mainland · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS other regions · App Store](https://apps.apple.com/app/id6849054940)
 
@@ -15,7 +13,7 @@
 ## How do you play the first run?
 
 1. **Choose a wordbook.** English options include Primary, Middle School, High School, CET-4, CET-6, IELTS, and TOEFL. Japanese options run from JLPT N5 to N1.
-2. **Tap “Start Learning” (开始学习).** Review the new words, meanings, and example sentences, then challenge monsters with the words you just learned. Your character runs forward automatically, so you only need to recognize the words.
+2. **Tap Learn.** Review the new words, meanings, and example sentences, then challenge monsters with the words you just learned. Your character runs forward automatically, so you only need to recognize the words.
 3. **Pick the meaning and build combos.** Tap an answer, or press `1` `2` `3` `4` on the keyboard. Faster answers make cleaner attacks. A wrong answer or timeout lets the monster strike back and breaks the combo. Missed words are asked again before the Boss fight until you get them right.
 4. **Break the Boss’s shield.** When you face the Soup Pot King (汤锅王) or the Sumo Zombie (相扑手僵尸), each correct answer shatters one shield layer. After the fight, you can review your rank, score, and missed words.
 
@@ -23,9 +21,9 @@ The default swordsman **Ray (曜川)** dashes in with a sword. Collect 300 coins
 
 ## How do you review the next day?
 
-Tap **Review** (复习) on the home screen to jump straight into a fight. The game schedules questions with spaced repetition and prioritizes words that are due. If there are not enough due words, it fills in with words you have studied but not yet mastered. Each word is asked once in regular combat and once in the Boss fight.
+Tap **Review** on the home screen to jump straight into a fight. The game schedules questions with spaced repetition and prioritizes words that are due. If there are not enough due words, it fills in with words you have studied but not yet mastered. Each word is asked once in regular combat and once in the Boss fight.
 
-If the same word appears in multiple wordbooks, progress is stored only once. You can mark familiar words as **Mastered** (已掌握); later study and review sessions will skip them. You can adjust how many new words to learn each day and how many words to fight per run in the wordbook settings on the home screen.
+If the same word appears in multiple wordbooks, progress is stored only once. You can mark familiar words as **Known**; later study and review sessions will skip them. You can adjust how many new words to learn each day and how many words to fight per run in the wordbook settings on the home screen.
 
 ## Install and controls
 
