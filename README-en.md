@@ -39,4 +39,4 @@ Phones support landscape and portrait. On touch screens, tap the pause button; o
 
 This repository provides game installers and gameplay notes. If you run into a problem, please [submit feedback](https://github.com/yuankui/wordrush/issues/new) and include your device model, game version, and steps to reproduce.
 
-[Official site](https://funloop.dev/wordrush) ｜ [All releases](https://github.com/yuankui/wordrush/releases)
+[Official site](https://funloop.dev/wordrush) ｜ [All releases](https://github.com/yuankui/wordrush/releases) ｜ [Discord community](https://discord.gg/VQBsXxF8Q)
