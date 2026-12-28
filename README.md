@@ -41,4 +41,4 @@
 
 本仓库提供游戏安装包和玩法说明。遇到问题时，欢迎[提交反馈](https://github.com/yuankui/wordrush/issues/new)，请附上设备型号、游戏版本和复现步骤。
 
-[游戏官网](https://funloop.dev/wordrush) ｜ [所有版本](https://github.com/yuankui/wordrush/releases)
+[游戏官网](https://funloop.dev/wordrush) ｜ [所有版本](https://github.com/yuankui/wordrush/releases) ｜ [Discord 社区](https://discord.gg/VQBsXxF8Q)
