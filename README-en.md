@@ -12,7 +12,7 @@
 
 ## How do you play the first run?
 
-1. **Choose a wordbook.** English options include Primary, Middle School, High School, CET-4, CET-6, IELTS, and TOEFL. Japanese options run from JLPT N5 to N1. Textbook sync: PEP (People's Education Press) and Yilin editions, Grades 3–9, both semesters, plus New Concept English Books 1–4. For PEP and Yilin textbooks with unit support, practice unit by unit and review the mistakes from a whole unit or the entire book.
+1. **Choose a wordbook.** English options include Primary, Middle School, High School, CET-4, CET-6, IELTS, and TOEFL. Japanese options run from JLPT N5 to N1.
 2. **Tap Learn.** Review the new words, meanings, and example sentences, then challenge monsters with the words you just learned. Your character runs forward automatically, so you only need to recognize the words.
 3. **Pick the meaning and build combos.** Tap an answer, or press `1` `2` `3` `4` on the keyboard. Faster answers make cleaner attacks. A wrong answer or timeout lets the monster strike back and breaks the combo. Missed words are asked again before the Boss fight until you get them right.
 4. **Break the Boss’s shield.** When you face the Soup Pot King (汤锅王) or the Sumo Zombie (相扑手僵尸), each correct answer shatters one shield layer. After the fight, you can review your rank, score, and missed words.
