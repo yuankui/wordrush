@@ -7,7 +7,7 @@
 **Download**　[Android · Windows · macOS](https://github.com/yuankui/wordrush/releases/latest) ｜ [iOS China Mainland · TestFlight](https://testflight.apple.com/join/nzBaURV5) ｜ [iOS other regions · App Store](https://apps.apple.com/app/id6849054940)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8bf0fbb0-3ef3-4e7b-9088-e0b82e2a31c6" alt="Word Rush gameplay: answering vocabulary questions to attack, building combos, breaking the Soup Pot King’s shield, then viewing an SSS+ rank and five-axis radar chart" width="640">
+  <img src="assets/gameplay.gif" alt="Word Rush gameplay: answering words, building combos, breaking the Boss shield and landing a finisher, then viewing an SSS+ result" width="640">
 </p>
 
 ## How do you play the first run?
